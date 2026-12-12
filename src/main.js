@@ -111,6 +111,7 @@ const views = {
         <a class="btn" href="${profile.cv}" target="_blank" rel="noopener">CV İndir</a>
         <a class="btn" href="/iletisim.html">İletişime Geç</a>
       </div>
+      <div class="socials mono"><a href="${profile.github}" target="_blank" rel="noopener">GitHub</a><a href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a href="${profile.instagram}" target="_blank" rel="noopener">Instagram</a></div>
       <div class="scroll-hint mono">aşağı kaydır ↓</div>
     </section>
 
@@ -178,7 +179,7 @@ const views = {
         <p>Staj, iş fırsatı, proje ya da sadece sohbet için yaz.</p>
         <a class="btn primary big" href="mailto:${profile.email}">${profile.email}</a>
         <p class="muted">${profile.location}</p>
-        <div class="socials mono"><a href="${profile.github}" target="_blank" rel="noopener">GitHub</a><a href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a href="/iletisim.html">İletişim</a></div>
+        <div class="socials mono"><a href="${profile.github}" target="_blank" rel="noopener">GitHub</a><a href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a href="${profile.instagram}" target="_blank" rel="noopener">Instagram</a><a href="/iletisim.html">İletişim</a></div>
       </div>
     </section>`;
   },
@@ -200,6 +201,7 @@ const views = {
           <a class="btn primary" href="${profile.cv}" target="_blank" rel="noopener">CV İndir (PDF)</a>
           <a class="btn" href="${profile.github}" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="${profile.instagram}" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
       <div class="about-text">
@@ -309,6 +311,7 @@ const views = {
         <a class="c-row" href="mailto:${profile.email}"><span class="mono">E-posta</span><b>${profile.email}</b></a>
         <a class="c-row" href="${profile.github}" target="_blank" rel="noopener"><span class="mono">GitHub</span><b>github.com/yunusemrecskn</b></a>
         <a class="c-row" href="${profile.linkedin}" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><b>/in/yunussemreecoskunn</b></a>
+        <a class="c-row" href="${profile.instagram}" target="_blank" rel="noopener"><span class="mono">Instagram</span><b>@ynsemre.csknn</b></a>
         <div class="c-row"><span class="mono">Konum</span><b>${profile.location}</b></div>
         <a class="btn primary" href="${profile.cv}" target="_blank" rel="noopener">CV İndir (PDF)</a>
       </div>

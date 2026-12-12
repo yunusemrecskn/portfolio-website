@@ -40,6 +40,7 @@ export function renderFooter() {
         <a href="mailto:${profile.email}">E-posta</a>
         <a href="${profile.github}" target="_blank" rel="noopener">GitHub</a>
         <a href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="${profile.instagram}" target="_blank" rel="noopener">Instagram</a>
         <a href="${profile.cv}" target="_blank" rel="noopener">CV (PDF)</a>
       </div>
     </div>

@@ -9,6 +9,7 @@ export const profile = {
   email: 'ynsemre.coskun10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/yunussemreecoskunn/',
   github: 'https://github.com/yunusemrecskn',
+  instagram: 'https://www.instagram.com/ynsemre.csknn/',
   cv: '/cv/Yunus-Emre-Coskun-CV.pdf',
   photo: '/img/profile.jpg',
   intro:
