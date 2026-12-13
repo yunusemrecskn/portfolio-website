@@ -32,15 +32,22 @@ function cover(p) {
   if (c === 'cover-pes')
     return `<div class="cover cover-pes"><img class="shot" src="/img/pestoptan/katalog.jpg" alt="Pes Toptan ürün kataloğu ekran görüntüsü" loading="lazy"><span class="badge mono live">● canlıda · pestoptan.com.tr</span></div>`;
   if (c === 'cover-cpu')
-    return `<div class="cover cover-cpu mono"><div class="rom">0000 0600 0804 2100<br>1A25 3A84 06C1 0001<br>1281 3812 2B0A</div><div class="dp"><b>PC</b><b>ROM</b><b>REG</b><b>ALU</b><b>RAM</b></div><span class="badge mono">single-cycle · Logisim</span></div>`;
+    return `<div class="cover cover-cpu mono"><div class="rom">0000 0600 0804 2100<br>1A25 3A84 06C1 0001<br>1281 3812 2B0A</div><div class="dp"><b>PC</b><b>ROM</b><b>REG</b><b>ALU</b><b>RAM</b></div><span class="badge mono">tek çevrimli · Logisim</span></div>`;
   if (c === 'cover-chess') return `<div class="cover cover-chess"><div class="board"></div><span class="piece">♞</span><span class="piece p2">♛</span></div>`;
   if (c === 'cover-comcont')
     return `<div class="cover cover-comcont"><div class="bubble l">Merhaba! 👋</div><div class="bubble r">Merhaba, seni anlıyorum.</div><div class="bubble l">İletişim artık çift yönlü.</div><span class="badge mono">TEKNOFEST 2023 · 6.</span></div>`;
   if (c === 'cover-crypto')
-    return `<div class="cover cover-crypto mono"><div>AES · DES · ECDSA<br>ECDH · DSA · ElGamal<br>Paillier · MD5 · Base64<br>Hill · Playfair · Bifid</div><span class="key">🔐</span></div>`;
+    return `<div class="cover cover-crypto mono"><div>AES · DES · RSA<br>ECDSA · ECDH · DSA<br>ElGamal · Paillier · SHA-1<br>Hill · Playfair · Vigenère</div><span class="key">🔐</span></div>`;
   if (c === 'cover-country') return `<div class="cover cover-country"><span class="globe">🌍</span><div class="fake-search mono">ülke ara…</div></div>`;
   if (c === 'cover-green') return `<div class="cover cover-green"><span class="leaf">🌱</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>`;
   if (c === 'cover-web') return `<div class="cover cover-web"><div class="win"><b></b><b></b><b></b><div class="l1"></div><div class="l2"></div><div class="l3"></div></div></div>`;
+  if (c === 'cover-pacman') {
+    let dots = '';
+    for (let i = 0; i < 7; i++) dots += `<i style="animation-delay:${i * 0.18}s"></i>`;
+    return `<div class="cover cover-pacman"><span class="pac"></span><div class="pdots">${dots}</div><span class="ghost">👻</span><span class="badge mono">insan vs. yapay zekâ</span></div>`;
+  }
+  if (c === 'cover-gen')
+    return `<div class="cover cover-gen ${p.tone || 't1'}"><span class="gi">${p.icon || '💡'}</span>${p.badge ? `<span class="badge mono">${esc(p.badge)}</span>` : ''}</div>`;
   return `<div class="cover cover-site mono"><span>&lt;YE/&gt;</span></div>`;
 }
 
@@ -137,6 +144,7 @@ const views = {
           <li><b>Backend &amp; API</b> C# / .NET, ASP.NET Core ve Java ile temiz, test edilebilir servisler.</li>
           <li><b>Veritabanı</b> MS SQL ve PostgreSQL ile tasarım, sorgu ve veri akışı optimizasyonu.</li>
           <li><b>Sistem &amp; Oyun</b> C++ ile ECS mimarili 2D oyun motoru, POSIX süreç yönetimi.</li>
+          <li><b>Yapay Zeka &amp; Veri</b> Python, scikit-learn ve PyTorch ile makine öğrenmesi ve arama algoritmaları.</li>
           <li><b>Girişimcilik</b> COMCONT ile TEKNOFEST Türkiye 6.’sı; ekip yönetimi.</li>
         </ul>
         ${chips(techCloud.slice(0, 12))}
@@ -147,11 +155,11 @@ const views = {
       <div class="ov-grid">
         <div class="ov-text reveal">
           <h2 class="sec-title"><span class="mono num">//</span> Genel bakış</h2>
-          <p>Bilgisayar Mühendisliği son sınıf öğrencisi olarak <b>backend geliştirme</b>, veritabanı ve sistem programlamaya odaklanıyorum. Gerçek işlerde C# / .NET ve Java ile API geliştirdim; oyun motoru ve işletim sistemi projeleriyle donanıma yakın katmanları, COMCONT ile de bir ürünü sıfırdan girişime çevirmeyi öğrendim.</p>
+          <p>Bilgisayar Mühendisliği son sınıf öğrencisi olarak <b>backend geliştirme</b>, veritabanı ve sistem programlamaya odaklanıyorum. Bankacılık, havacılık ve toplu taşıma stajlarımda C# / .NET ile API geliştirdim, Turkcell programında Java ile çalıştım; oyun motoru ve işletim sistemi projeleriyle donanıma yakın katmanları, COMCONT ile de bir ürünü sıfırdan girişime çevirmeyi öğrendim.</p>
           <p>Kullanıcıyı düşünen, sürdürülebilir ve ölçülebilir çözümler kurmayı seviyorum.</p>
         </div>
         <div class="ov-cards">
-          <article class="ov-card tilt reveal c1"><div class="gem g1"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Backend Developer</h3><small>C# · .NET · Java · SQL</small></article>
+          <article class="ov-card tilt reveal c1"><div class="gem g1"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Backend Geliştirici</h3><small>C# · .NET · Java · SQL</small></article>
           <article class="ov-card tilt reveal c2"><div class="gem g2"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Sistem &amp; Oyun</h3><small>C++ · ECS · OpenGL · POSIX</small></article>
           <article class="ov-card tilt reveal c3"><div class="gem g3"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Girişimci</h3><small>COMCONT · TEKNOFEST 6.</small></article>
         </div>
@@ -194,7 +202,7 @@ const views = {
         <p class="muted">${profile.location}</p>
         <div class="facts">
           <div><small>Okul</small><span>FSMVÜ · Bilgisayar Müh.</span></div>
-          <div><small>Sınıf</small><span>Son sınıf (2026)</span></div>
+          <div><small>Mezuniyet</small><span>Ocak 2027</span></div>
           <div><small>Durum</small><span class="ok">Aktif iş arıyor</span></div>
         </div>
         <div class="cta col">
@@ -220,19 +228,20 @@ const views = {
 
   experience() {
     return `
-    ${pageHead('// deneyim', 'İş &amp; <span class="grad">staj yolculuğum</span>', 'Havacılıktan bankacılığa, toplu taşımadan girişimciliğe farklı sektörlerde gerçek projelerde görev aldım.')}
+    ${pageHead('// deneyim', 'İş &amp; <span class="grad">staj yolculuğum</span>', 'Bankacılıktan havacılığa, toplu taşımadan girişimciliğe farklı sektörlerde staj yaptım, programlara seçildim ve gerçek projelerde görev aldım.')}
     <section class="wrap">${timeline(experience)}</section>`;
   },
 
   projects() {
     return `
-    ${pageHead('// projeler', 'Yaptığım <span class="grad">işler</span>', 'Bitirme projesinden dönem ödevlerine, girişimden ideathon fikrine kadar.')}
+    ${pageHead('// projeler', 'Yaptığım <span class="grad">işler</span>', 'Bitirme projesinden canlıdaki web sitelerine, yapay zekâ ödevlerinden girişime kadar. Kaynak kodların çoğu GitHub’da açık.')}
     <section class="wrap">
       <div class="filters" id="filters">
         ${projectCats.map((c, i) => `<button class="chip-btn ${i === 0 ? 'on' : ''}" data-cat="${c}">${c}</button>`).join('')}
       </div>
       <div class="grid" id="proj-grid">${projects.map(projectCard).join('')}</div>
       <p class="muted center-text" id="empty" hidden>Bu kategoride proje yok.</p>
+      <div class="center-cta reveal"><a class="btn primary" href="${profile.github}?tab=repositories" target="_blank" rel="noopener">Tüm kaynak kodlar GitHub’da ↗</a></div>
     </section>`;
   },
 
@@ -251,7 +260,10 @@ const views = {
       <h1>${esc(p.title)}</h1>
       <p class="lead">${esc(p.subtitle)}</p>
       ${chips(p.stack)}
-      ${p.link ? `<a class="btn primary live-btn" href="${p.link.url}" target="_blank" rel="noopener">${esc(p.link.label)} ↗</a>` : ''}
+      <div class="cta">
+        ${p.link ? `<a class="btn primary live-btn" href="${p.link.url}" target="_blank" rel="noopener">${esc(p.link.label)} ↗</a>` : ''}
+        ${p.github ? `<a class="btn ${p.link ? '' : 'primary'} live-btn" href="${p.github}" target="_blank" rel="noopener">GitHub’da incele ↗</a>` : ''}
+      </div>
     </section>
     <section class="wrap detail">
       <div class="detail-cover glass reveal">${cover(p)}</div>

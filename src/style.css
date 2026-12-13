@@ -363,3 +363,21 @@ a.c-row:hover b { color: var(--a); }
   .ov-card.c2 { margin-top: 0; }
 }
 @media (max-width: 480px) { .ov-card { width: 100%; min-height: 210px; } }
+
+/* ---------- Genel kapak (cover-gen) ve Pac-Man kapağı ---------- */
+.cover-gen .gi { font-size: clamp(3rem, 7vw, 4.6rem); filter: drop-shadow(0 8px 18px #0008); animation: bob 3.2s ease-in-out infinite; }
+.cover-gen::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(255,255,255,.10), transparent 60%); }
+.cover-gen.t1 { background: linear-gradient(135deg, #0b2a4a, #10153a); }
+.cover-gen.t2 { background: linear-gradient(135deg, #2a1440, #0c1d3d); }
+.cover-gen.t3 { background: linear-gradient(135deg, #1d1046, #3a0f3f); }
+.cover-gen.t4 { background: linear-gradient(135deg, #0c3330, #0b1a33); }
+.cover-gen.t5 { background: linear-gradient(135deg, #3a1d0c, #1a0f2e); }
+.cover-pacman { background: #05061a; }
+.cover-pacman .pac { position: absolute; left: 14%; top: 50%; width: 22%; aspect-ratio: 1; margin-top: -11%; border-radius: 50%;
+  background: conic-gradient(from 120deg, #ffd23f 0 300deg, transparent 300deg 360deg); animation: chomp .35s ease-in-out infinite alternate; }
+@keyframes chomp { to { background: conic-gradient(from 95deg, #ffd23f 0 350deg, transparent 350deg 360deg); } }
+.cover-pacman .pdots { position: absolute; left: 40%; right: 18%; top: 50%; display: flex; justify-content: space-between; transform: translateY(-50%); }
+.cover-pacman .pdots i { width: 9px; height: 9px; border-radius: 50%; background: #ffe7a8; animation: flick 1.3s ease-in-out infinite; }
+.cover-pacman .ghost { position: absolute; right: 6%; top: 50%; transform: translateY(-50%); font-size: clamp(2rem, 4vw, 2.8rem); animation: bob 2.4s ease-in-out infinite; }
+.proj-hero .cta { margin-top: 1.4rem; }
+.proj-hero .cta .live-btn { margin-top: 0; }
